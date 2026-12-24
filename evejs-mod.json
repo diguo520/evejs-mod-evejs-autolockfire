@@ -5,7 +5,7 @@
     "name": "波坤太叔"
   },
   "category": "工具",
-  "changelog": "适配261130.2",
+  "changelog": "支持V261223.2",
   "conflicts": [],
   "delisted": false,
   "description": "仿国服自动锁定，自动集火",
@@ -14,13 +14,14 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/diguo520/evejs-mod-evejs-autolockfire/releases/download/v1.1.12/evejs-autolockfire-1.1.12.zip"
+      "url": "https://github.com/diguo520/evejs-mod-evejs-autolockfire/releases/download/v1.1.14/evejs-autolockfire-1.1.14.zip"
     }
   ],
   "evejsVersions": [
     "261115.2",
     "261126.2",
-    "261130.2"
+    "261130.2",
+    "261223.2"
   ],
   "featured": false,
   "highlights": [
@@ -29,18 +30,18 @@
   ],
   "history": [],
   "id": "evejs-autolockfire",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-24",
   "readme": [
     "从国服客户端移植过来的舰船 HUD 按钮组：在飞行界面右侧加一排按钮，用来一键锁定、集火、停止锁定与停止开火。"
   ],
   "repo": "https://github.com/diguo520/evejs-mod-evejs-autolockfire",
   "requiresRestart": true,
-  "sha256": "1ba63e9f6526a123f952a2d5e14d42ce325d774830dc0b5f1baeae1066997cc5",
-  "sizeBytes": 116330,
+  "sha256": "dcf1ae3f6e5bee5544b1ea79cb86ac06c3221561f427e9c60552aebabb530e7c",
+  "sizeBytes": 116422,
   "tags": [
     "锁定",
     "集火",
     "自动"
   ],
-  "version": "1.1.12"
+  "version": "1.1.14"
 }
